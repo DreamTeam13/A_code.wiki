@@ -1,0 +1,2 @@
+Welcome to the A_code wiki!
+A HFDRKJDS GFLKJDSAHGFKJDS HGFKJMXSA
